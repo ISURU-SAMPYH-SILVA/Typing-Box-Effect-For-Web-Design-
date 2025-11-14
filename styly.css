@@ -1,0 +1,23 @@
+* {
+  padding: 0%;
+  margin: 0%;
+
+}
+
+#typingBox::after {
+  content: "|";
+  animation: blink 0.7s infinite;
+  margin-left: .5vh;
+}
+
+@keyframes blink {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+}
